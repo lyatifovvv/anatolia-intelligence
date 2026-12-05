@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "Anatolia Intelligence: An Open-Source AI-Powered Economic Intelligence and Simulation Platform for Türkiye"
+type: software
+authors:
+  - name: "Anatolia Intelligence contributors"
+repository-code: "https://github.com/lyatifovvv/anatolia-intelligence"
+license: Apache-2.0
+keywords:
+  - economics
+  - Türkiye
+  - macroeconomic modelling
+  - multi-agent systems
+  - retrieval-augmented generation
+  - financial risk
+  - SME

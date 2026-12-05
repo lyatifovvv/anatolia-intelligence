@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "anatolia-intelligence"
+version = "0.1.0"
+description = "Open-source, AI-powered economic intelligence and simulation platform for Türkiye."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "Anatolia Intelligence contributors" }]
+keywords = ["economics", "turkiye", "macroeconomics", "simulation", "multi-agent", "rag", "risk"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Office/Business :: Financial",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "anthropic",
+    "numpy",
+    "pandas",
+    "statsmodels",
+    "pydantic",
+    "httpx",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.urls]
+Repository = "https://github.com/lyatifovvv/anatolia-intelligence"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/anatolia"]
+
+[tool.ruff]
+line-length = 100
